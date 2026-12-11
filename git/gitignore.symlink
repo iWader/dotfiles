@@ -11,3 +11,5 @@ yarn-error.log
 .vagrant/
 .chief/
 .claude/settings.*
+
+**/.claude/settings.local.json
